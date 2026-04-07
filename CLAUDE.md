@@ -6,18 +6,29 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a collection of 41 agent skills for Claude Code and agentskills.io-compatible agents. Skills provide specialized domain knowledge and frameworks for specific use cases (UX design, marketing, product strategy, sales, operations, positioning, virality, code quality, systems architecture, etc.).
 
+All skills must comply with the [OpenAgentSkills specification](https://agentskills.io/specification).
+
 ## Repository Structure
 
 ```
 skills/
+├── .claude/skills/        # Symlinks for Claude Code IDE integration
 ├── .claude-plugin/
-│   └── marketplace.json   # Marketplace configuration for plugin installation
+│   └── marketplace.json   # Marketplace config (v1.3.0); lists all plugin collections
+├── .cursor/skills/        # Symlinks for Cursor IDE integration
+├── .github/
+│   ├── copilot-instructions.md  # GitHub Copilot agent instructions (mirrors key rules)
+│   └── FUNDING.yml
+├── .pi/skills/            # Symlinks for Pi IDE integration
+├── .windsurf/skills/      # Symlinks for Windsurf IDE integration
 ├── {skill-name}/
-│   ├── SKILL.md           # Main skill file with YAML frontmatter + markdown instructions
-│   └── references/        # Supporting reference files (optional)
+│   ├── SKILL.md           # Main skill file (YAML frontmatter + markdown; max 500 lines)
+│   └── references/        # Supporting reference files (optional; 1500–3000 words each)
 │       └── *.md
-├── scripts/               # Utility scripts
+├── scripts/
+│   └── sync-ide-skills.sh # Regenerates IDE symlinks after adding/removing skills
 ├── CLAUDE.md              # This file
+├── EXAMPLES.md            # Copy-pasteable prompts organized by user persona
 └── README.md              # Skill catalog with descriptions and installation instructions
 ```
 
@@ -90,7 +101,7 @@ See: [references/file.md](references/file.md)
 ```
 
 ### Required Fields
-- `name`: Unique identifier (lowercase, hyphens for spaces, max 64 chars)
+- `name`: Unique identifier (lowercase, hyphens only, max 64 chars); must match the parent directory name exactly
 - `description`: What the skill does and when to use it (max 1024 chars). Use numbered use cases: `(1) ..., (2) ..., (3) ...`
 
 ### Recommended Fields (for marketplace)
@@ -98,19 +109,39 @@ See: [references/file.md](references/file.md)
 - `metadata.author`: Author/organization name (we use `wondelai`)
 - `metadata.version`: Semantic version
 
-The YAML frontmatter `description` field is critical for skill discovery - it should include keywords and trigger phrases that help match user requests to the skill. Single quotes in YAML values must be escaped by doubling them (`''`).
+The YAML frontmatter `description` field is critical for skill discovery — it should include keywords and trigger phrases that help match user requests to the skill. Single quotes in YAML values must be escaped by doubling them (`''`).
+
+### Size Limit
+
+Keep the main `SKILL.md` under **500 lines** (≈5000 tokens). Move detailed content, case studies, and long reference tables to `references/*.md` files (aim for 1500–3000 words each).
 
 ## Adding New Skills
 
 1. Create a new folder: `{skill-name}/`
-2. Create `SKILL.md` with YAML frontmatter (`name`, `description`) and skill instructions
-3. Add `references/` folder with supporting `.md` files (each 1500-3000 words)
+2. Create `SKILL.md` with YAML frontmatter (`name`, `description`, `license`, `metadata`) and skill instructions (max 500 lines)
+3. Add `references/` folder with supporting `.md` files (each 1500–3000 words)
 4. Add the skill to `README.md`:
    - Add to "Via skills.sh" installation list
    - Add row to "Available Skills" table
    - Add "Skill Details" section (description, About the author, Use when, Example prompts)
    - Add to "Copyright & Disclaimer" section
 5. Add the skill to `.claude-plugin/marketplace.json` under the appropriate plugin collection
+6. Run `bash scripts/sync-ide-skills.sh` to regenerate IDE symlinks (`.claude/skills/`, `.cursor/skills/`, `.windsurf/skills/`, `.pi/skills/`)
+7. Add example prompts to `EXAMPLES.md` under the relevant persona section
+
+## IDE Compatibility
+
+Skill directories are exposed to multiple IDEs via symlinks managed by `scripts/sync-ide-skills.sh`. The script:
+
+- Discovers all top-level directories containing `SKILL.md`
+- Recreates symlinks in `.claude/skills/`, `.cursor/skills/`, `.windsurf/skills/`, and `.pi/skills/`
+- Verifies no broken symlinks exist
+
+Run this script whenever skills are added or removed:
+
+```bash
+bash scripts/sync-ide-skills.sh
+```
 
 ## Installation
 
@@ -152,6 +183,22 @@ metadata:
   author: wondelai
   version: "1.1.0"
 ```
+
+When the overall marketplace plugin set changes (new plugin collections, renamed collections), bump the top-level `"version"` in `.claude-plugin/marketplace.json`.
+
+## Compliance Rules (from .github/copilot-instructions.md)
+
+These rules apply to all skill files and must be enforced:
+
+- All `SKILL.md` files must have valid YAML frontmatter with `name`, `description`, `license`, and `metadata` fields
+- `name` must be lowercase with hyphens only, max 64 characters, and match the parent directory name exactly
+- `description` must be max 1024 characters and include specific trigger phrases for skill discovery
+- Always bump `metadata.version` when modifying any skill content (MINOR for features, PATCH for fixes)
+- Use semantic versioning (`x.y.z`) for all version numbers
+- Write concise, actionable instructions for AI agents
+- Include practical examples and trigger phrases
+- Keep main `SKILL.md` under 500 lines; move detailed content to reference files
+- Use MIT license for all skills (author: wondelai)
 
 ## Commit Policy
 
