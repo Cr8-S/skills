@@ -1,0 +1,22 @@
+bundle:
+  name: superpowers-behavior
+  version: 1.0.0
+  description: 41 expert skills loaded from the superpowers library with progressive disclosure
+
+tools:
+  - module: tool-skills
+    source: git+https://github.com/microsoft/amplifier-module-tool-skills@main
+    config:
+      skills_dirs:
+        - git+https://github.com/ramparte/superpowers@main
+
+      visibility:
+        enabled: true
+        inject_role: "user"
+        max_skills_visible: 50
+        ephemeral: true
+        priority: 20
+
+context:
+  include:
+    - superpowers:context/instructions.md
