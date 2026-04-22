@@ -123,6 +123,20 @@ CREATE TABLE IF NOT EXISTS resource_requests (
   created_at TIMESTAMP DEFAULT NOW()
 );
 
+-- Private file storage columns (added after initial create for existing DBs)
+ALTER TABLE documents ADD COLUMN IF NOT EXISTS file_path VARCHAR(500);
+ALTER TABLE documents ADD COLUMN IF NOT EXISTS original_filename VARCHAR(255);
+
+-- Audit log: every document download is recorded
+CREATE TABLE IF NOT EXISTS document_access_log (
+  id BIGSERIAL PRIMARY KEY,
+  document_id INTEGER REFERENCES documents(id) ON DELETE SET NULL,
+  user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+  action VARCHAR(20) NOT NULL CHECK (action IN ('download', 'upload', 'view')),
+  ip_address VARCHAR(45),
+  accessed_at TIMESTAMP DEFAULT NOW()
+);
+
 -- Seed data
 INSERT INTO projects (name, number, location) VALUES
   ('Riverside Office Complex', 'PRJ-2026-001', '1200 River Rd, Austin TX'),
