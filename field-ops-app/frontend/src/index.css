@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+    /* Prevent double-tap zoom on iOS */
+    touch-action: manipulation;
+  }
+
+  /* Larger tap targets for mobile */
+  button, a, select, input, textarea {
+    @apply min-h-[44px];
+  }
+
+  input[type="number"], input[type="date"] {
+    /* Prevent iOS zoom on focus (requires font-size >= 16px) */
+    font-size: 16px;
+  }
+}
+
+@layer utilities {
+  .safe-area-pb {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}

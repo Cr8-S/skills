@@ -1,0 +1,6 @@
+.env
+nginx/ssl/
+backend/uploads/
+node_modules/
+*/node_modules/
+*/dist/
