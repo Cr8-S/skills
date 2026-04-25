@@ -20,6 +20,7 @@ Agent skills for Claude Code and agentskills.io-compatible agents. Browse all sk
 /plugin install team-motivation@wondelai-skills       # Drive (Autonomy, Mastery, Purpose)
 /plugin install code-craftsmanship@wondelai-skills    # Clean Code, Refactoring Patterns, Software Design Philosophy, Pragmatic Programmer, DDD
 /plugin install systems-architecture@wondelai-skills  # DDIA, System Design, Clean Architecture, Release It!, High Performance Browser Networking
+/plugin install social-impact@wondelai-skills         # Cancer Support Nonprofit
 ```
 
 ### Via skills.sh
@@ -31,6 +32,7 @@ Install via [skills.sh](https://skills.sh):
 npx skills add wondelai/skills
 
 # Or install individual skills
+npx skills add wondelai/skills/cancer-support-nonprofit
 npx skills add wondelai/skills/jobs-to-be-done
 npx skills add wondelai/skills/cro-methodology
 npx skills add wondelai/skills/refactoring-ui
@@ -119,6 +121,7 @@ npx skills add wondelai/skills/high-perf-browser
 | [clean-architecture](https://skills.wondel.ai/skills/clean-architecture/) | The Dependency Rule: dependencies point inward from frameworks to entities | [Robert C. Martin](https://x.com/unclebobmartin)'s [*"Clean Architecture"*](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164?tag=wondelai00-20) |
 | [release-it](https://skills.wondel.ai/skills/release-it/) | Production-ready systems: circuit breakers, bulkheads, timeouts, retry logic | [Michael Nygard](https://x.com/mtnygard)'s [*"Release It!"*](https://www.amazon.com/Release-Design-Deploy-Production-Ready-Software/dp/1680502395?tag=wondelai00-20) |
 | [high-perf-browser](https://skills.wondel.ai/skills/high-perf-browser/) | Web performance: network protocols, resource loading, browser rendering | [Ilya Grigorik](https://x.com/igrigorik)'s [*"High Performance Browser Networking"*](https://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763?tag=wondelai00-20) |
+| [cancer-support-nonprofit](https://skills.wondel.ai/skills/cancer-support-nonprofit/) | Build a sustainable cancer patient support nonprofit: care packages, patient navigation, affiliate revenue, and founder salary | Lisa Young's lived experience + nonprofit best practices |
 
 > **Looking for real-world scenarios?** See [EXAMPLES.md](EXAMPLES.md) for 49 copy-pasteable prompts organized by persona (founders, PMs, marketers, designers, sales, copywriters, solopreneurs).
 
@@ -1035,6 +1038,31 @@ Optimize web performance through network protocols, resource loading, and browse
 
 ---
 
+### [cancer-support-nonprofit](https://skills.wondel.ai/skills/cancer-support-nonprofit/)
+
+Build, fund, and sustain a mission-driven nonprofit serving cancer patients — with a paid founder salary, care package delivery program, patient resource navigation, and ethical affiliate revenue from recommended items.
+
+**About the founder:** Lisa Young is the founder and Executive Director, bringing direct lived experience navigating cancer treatment with limited financial resources. After going through a cancer diagnosis firsthand — facing the logistical, financial, and emotional challenges that thousands of patients encounter every day — Lisa recognized a critical gap: patients needed not just information, but a trusted guide and tangible support to survive the system. She built this organization to be what she needed when she was most vulnerable. Her lived experience is the organization's core competency.
+
+**Use when you need to:**
+- Structure a 501(c)(3) cancer support organization from the ground up
+- Design a care package program with item curation and affiliate revenue integration
+- Build a patient navigation system connecting people to financial, logistical, and emotional resources
+- Set a founder's salary that is legally defensible, board-approved, and mission-sustainable
+- Create donor fundraising campaigns, recurring giving programs, and year-end appeals
+- Generate passive revenue through ethical affiliate links on recommended products
+- Measure patient outcomes and report impact to donors, grantors, and the public
+
+**Example prompts:**
+- *"Help me set up the four-pillar revenue model for our cancer nonprofit. Use cancer-support-nonprofit skill."*
+- *"What items should we include in our first care package, and how do we integrate affiliate links? Use cancer-support-nonprofit skill."*
+- *"How do I write a board-approved compensation policy so I can pay myself a salary? Use cancer-support-nonprofit skill."*
+- *"Design our Year-End appeal campaign with a recurring giving ask. Use cancer-support-nonprofit skill."*
+- *"Set up our Amazon Associates affiliate strategy for the resource page. Use cancer-support-nonprofit skill."*
+- *"What KPIs should we track and how do we format our quarterly impact report for funders? Use cancer-support-nonprofit skill."*
+
+---
+
 ## Learn More: The Skills Ecosystem
 
 Want to go deeper with skills — how they work, how to create your own, and what's available across the community?
@@ -1096,6 +1124,7 @@ The methodologies and frameworks referenced in these skills are the intellectual
 - **Clean Architecture**: Robert C. Martin
 - **Release It!**: Michael Nygard
 - **High Performance Browser Networking**: Ilya Grigorik
+- **Cancer Support Nonprofit**: Lisa Young (founding framework and lived experience); regulatory guidance based on IRS Publication 557 and publicly available 501(c)(3) compliance resources
 
 These skills were created without directly copying or reproducing content from the original books or materials. They are based on:
 - Publicly available information about the methodologies

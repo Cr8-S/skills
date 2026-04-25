@@ -1,14 +1,14 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "wondelai-skills",
-  "description": "41 agent skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, and systems architecture — based on bestselling books",
+  "description": "42 agent skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, systems architecture, and social impact — based on bestselling books and practitioner frameworks",
   "owner": {
     "name": "Wondel.ai",
     "email": "hello@wondel.ai"
   },
   "metadata": {
-    "description": "41 agent skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, and systems architecture — based on bestselling books",
-    "version": "1.3.0"
+    "description": "42 agent skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, systems architecture, and social impact — based on bestselling books and practitioner frameworks",
+    "version": "1.4.0"
   },
   "plugins": [
     {
@@ -213,6 +213,25 @@
         "./clean-architecture",
         "./release-it",
         "./high-perf-browser"
+      ]
+    },
+    {
+      "name": "social-impact",
+      "description": "Nonprofit and social enterprise frameworks including a complete operational system for building a mission-driven cancer patient support nonprofit — covering founder compensation, care package programs, patient navigation, donor fundraising, and ethical affiliate revenue generation.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Wondel.ai",
+        "url": "https://wondel.ai"
+      },
+      "homepage": "https://github.com/wondelai/skills",
+      "repository": "https://github.com/wondelai/skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["nonprofit", "social-impact", "fundraising", "cancer-support", "affiliate-revenue", "patient-navigation", "founder-compensation", "501c3", "care-packages"],
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./cancer-support-nonprofit"
       ]
     }
   ]
