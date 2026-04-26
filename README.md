@@ -72,6 +72,7 @@ npx skills add wondelai/skills/system-design
 npx skills add wondelai/skills/clean-architecture
 npx skills add wondelai/skills/release-it
 npx skills add wondelai/skills/high-perf-browser
+npx skills add wondelai/skills/cancer-support-nonprofit
 ```
 
 ## Available Skills
@@ -119,6 +120,7 @@ npx skills add wondelai/skills/high-perf-browser
 | [clean-architecture](https://skills.wondel.ai/skills/clean-architecture/) | The Dependency Rule: dependencies point inward from frameworks to entities | [Robert C. Martin](https://x.com/unclebobmartin)'s [*"Clean Architecture"*](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164?tag=wondelai00-20) |
 | [release-it](https://skills.wondel.ai/skills/release-it/) | Production-ready systems: circuit breakers, bulkheads, timeouts, retry logic | [Michael Nygard](https://x.com/mtnygard)'s [*"Release It!"*](https://www.amazon.com/Release-Design-Deploy-Production-Ready-Software/dp/1680502395?tag=wondelai00-20) |
 | [high-perf-browser](https://skills.wondel.ai/skills/high-perf-browser/) | Web performance: network protocols, resource loading, browser rendering | [Ilya Grigorik](https://x.com/igrigorik)'s [*"High Performance Browser Networking"*](https://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763?tag=wondelai00-20) |
+| [cancer-support-nonprofit](https://skills.wondel.ai/skills/cancer-support-nonprofit/) | Evidence-based cancer support program design, patient navigation, caregiver care, and fundraising | [Jimmie C. Holland, MD](https://en.wikipedia.org/wiki/Jimmie_Holland)'s [*"The Human Side of Cancer"*](https://www.amazon.com/Human-Side-Cancer-Living-Uncertainty/dp/0060958707?tag=wondelai00-20) |
 
 > **Looking for real-world scenarios?** See [EXAMPLES.md](EXAMPLES.md) for 49 copy-pasteable prompts organized by persona (founders, PMs, marketers, designers, sales, copywriters, solopreneurs).
 
@@ -1035,6 +1037,30 @@ Optimize web performance through network protocols, resource loading, and browse
 
 ---
 
+### [cancer-support-nonprofit](https://skills.wondel.ai/skills/cancer-support-nonprofit/)
+
+Evidence-based framework for designing and operating cancer support programs. Covers patient journey mapping, professionally facilitated support groups, patient navigation, caregiver support systems, impact measurement, and fundraising for cancer causes.
+
+**About the author:** [Jimmie C. Holland, MD](https://en.wikipedia.org/wiki/Jimmie_Holland) (1928–2017) was the Wayne E. Chapman Chair in Psychiatric Oncology at Memorial Sloan Kettering Cancer Center and the founder of psycho-oncology — the field studying the psychological and social impact of cancer on patients and families. She co-founded the International Psycho-Oncology Society (IPOS), established the first psychiatric oncology service at a major cancer center, and spent five decades proving that emotional and psychological care is a clinical necessity in cancer treatment. Her book [*"The Human Side of Cancer"*](https://www.amazon.com/Human-Side-Cancer-Living-Uncertainty/dp/0060958707?tag=wondelai00-20), co-authored with Sheldon Lewis, brought psycho-oncology to general audiences and became the foundational reference for cancer support organizations worldwide.
+
+**Use when you need to:**
+- Design phase-specific support programs for cancer patients (diagnosis, treatment, survivorship, end of life)
+- Build or evaluate patient navigation programs
+- Create caregiver-specific support and respite programs
+- Implement distress screening and outcome measurement systems
+- Write fundraising copy or design donor campaigns for cancer causes
+- Evaluate organizational readiness and program quality
+- Understand the evidence base for different psychosocial interventions
+
+**Example prompts:**
+- *"Design a support program portfolio for our newly launched cancer support nonprofit. Use cancer-support-nonprofit skill."*
+- *"Audit our current programs — which phases of the cancer journey are we missing? Use cancer-support-nonprofit skill."*
+- *"Write a fundraising appeal for our patient navigation program using a patient story. Use cancer-support-nonprofit skill."*
+- *"What distress screening tools should we use at intake and how do we route patients based on scores? Use cancer-support-nonprofit skill."*
+- *"Create a caregiver support group program description and facilitation guidelines. Use cancer-support-nonprofit skill."*
+
+---
+
 ## Learn More: The Skills Ecosystem
 
 Want to go deeper with skills — how they work, how to create your own, and what's available across the community?
@@ -1096,6 +1122,7 @@ The methodologies and frameworks referenced in these skills are the intellectual
 - **Clean Architecture**: Robert C. Martin
 - **Release It!**: Michael Nygard
 - **High Performance Browser Networking**: Ilya Grigorik
+- **The Human Side of Cancer**: Jimmie C. Holland, MD, Sheldon Lewis
 
 These skills were created without directly copying or reproducing content from the original books or materials. They are based on:
 - Publicly available information about the methodologies

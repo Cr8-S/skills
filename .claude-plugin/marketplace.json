@@ -1,14 +1,14 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "wondelai-skills",
-  "description": "41 agent skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, and systems architecture — based on bestselling books",
+  "description": "42 agent skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, systems architecture, and cancer support nonprofits — based on bestselling books",
   "owner": {
     "name": "Wondel.ai",
     "email": "hello@wondel.ai"
   },
   "metadata": {
-    "description": "41 agent skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, and systems architecture — based on bestselling books",
-    "version": "1.3.0"
+    "description": "42 agent skills for product strategy, UX design, marketing, sales, motivation, conversion optimization, code quality, systems architecture, and cancer support nonprofits — based on bestselling books",
+    "version": "1.4.0"
   },
   "plugins": [
     {
@@ -213,6 +213,25 @@
         "./clean-architecture",
         "./release-it",
         "./high-perf-browser"
+      ]
+    },
+    {
+      "name": "cancer-support",
+      "description": "Evidence-based cancer support nonprofit framework covering patient journey mapping, psychosocial support programs, patient navigation, caregiver support, impact measurement, and fundraising — based on Jimmie C. Holland's psycho-oncology model and Cancer Support Community best practices",
+      "version": "1.0.0",
+      "author": {
+        "name": "Wondel.ai",
+        "url": "https://wondel.ai"
+      },
+      "homepage": "https://github.com/wondelai/skills",
+      "repository": "https://github.com/wondelai/skills",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["cancer-support", "nonprofit", "psycho-oncology", "patient-navigation", "caregiver", "survivorship", "cancer-fundraising", "support-groups", "oncology-social-work"],
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./cancer-support-nonprofit"
       ]
     }
   ]
