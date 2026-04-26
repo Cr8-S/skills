@@ -16,7 +16,7 @@ Agent skills for Claude Code and agentskills.io-compatible agents. Browse all sk
 /plugin install marketing-cro@wondelai-skills         # CRO Methodology, StoryBrand, Scorecard Marketing, Contagious, 1-Page Marketing
 /plugin install sales-influence@wondelai-skills       # Influence Psychology, Predictable Revenue, Made to Stick, $100M Offers
 /plugin install product-innovation@wondelai-skills    # Lean Startup, Design Sprint, Design of Everyday Things, Inspired, Continuous Discovery
-/plugin install strategy-growth@wondelai-skills       # Crossing the Chasm, Blue Ocean Strategy, Traction/EOS, Obviously Awesome
+/plugin install strategy-growth@wondelai-skills       # Crossing the Chasm, Blue Ocean Strategy, Traction/EOS, Obviously Awesome, SWOT Cancer Nonprofit
 /plugin install team-motivation@wondelai-skills       # Drive (Autonomy, Mastery, Purpose)
 /plugin install code-craftsmanship@wondelai-skills    # Clean Code, Refactoring Patterns, Software Design Philosophy, Pragmatic Programmer, DDD
 /plugin install systems-architecture@wondelai-skills  # DDIA, System Design, Clean Architecture, Release It!, High Performance Browser Networking
@@ -72,6 +72,7 @@ npx skills add wondelai/skills/system-design
 npx skills add wondelai/skills/clean-architecture
 npx skills add wondelai/skills/release-it
 npx skills add wondelai/skills/high-perf-browser
+npx skills add wondelai/skills/swot-cancer-nonprofit
 ```
 
 ## Available Skills
@@ -119,6 +120,7 @@ npx skills add wondelai/skills/high-perf-browser
 | [clean-architecture](https://skills.wondel.ai/skills/clean-architecture/) | The Dependency Rule: dependencies point inward from frameworks to entities | [Robert C. Martin](https://x.com/unclebobmartin)'s [*"Clean Architecture"*](https://www.amazon.com/Clean-Architecture-Craftsmans-Software-Structure/dp/0134494164?tag=wondelai00-20) |
 | [release-it](https://skills.wondel.ai/skills/release-it/) | Production-ready systems: circuit breakers, bulkheads, timeouts, retry logic | [Michael Nygard](https://x.com/mtnygard)'s [*"Release It!"*](https://www.amazon.com/Release-Design-Deploy-Production-Ready-Software/dp/1680502395?tag=wondelai00-20) |
 | [high-perf-browser](https://skills.wondel.ai/skills/high-perf-browser/) | Web performance: network protocols, resource loading, browser rendering | [Ilya Grigorik](https://x.com/igrigorik)'s [*"High Performance Browser Networking"*](https://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763?tag=wondelai00-20) |
+| [swot-cancer-nonprofit](https://skills.wondel.ai/skills/swot-cancer-nonprofit/) | SWOT strategic analysis framework adapted for grassroots cancer support nonprofits | Albert Humphrey's SWOT framework adapted with [*"Nonprofit Strategy Revolution"*](https://www.amazon.com/Nonprofit-Strategy-Revolution-Real-Time-Strategic/dp/0940069547?tag=wondelai00-20) by David La Piana |
 
 > **Looking for real-world scenarios?** See [EXAMPLES.md](EXAMPLES.md) for 49 copy-pasteable prompts organized by persona (founders, PMs, marketers, designers, sales, copywriters, solopreneurs).
 
@@ -1035,6 +1037,30 @@ Optimize web performance through network protocols, resource loading, and browse
 
 ---
 
+### [swot-cancer-nonprofit](https://skills.wondel.ai/skills/swot-cancer-nonprofit/)
+
+SWOT strategic analysis framework adapted for grassroots cancer support nonprofits. Surfaces genuine organizational strengths (survivor networks, medical trust, volunteer passion), names hard-to-admit weaknesses (founder dependency, funding concentration, volunteer burnout), identifies time-sensitive opportunities (grants, corporate ESG, hospital partnerships), and prepares for external threats (donor fatigue, competition, regulatory risk). Converts analysis into 90-day action priorities with named owners.
+
+**About the framework:** The SWOT analysis was developed by **Albert Humphrey** at the Stanford Research Institute in the 1960s as a way to audit an organization against its environment. This skill adapts the framework specifically for grassroots, mission-driven cancer support nonprofits — organizations where emotional commitment to the cause can create blind spots, and where honest strategic assessment can be the difference between organizational resilience and crisis. Drawing on nonprofit strategy literature including David La Piana's [*"Nonprofit Strategy Revolution"*](https://www.amazon.com/Nonprofit-Strategy-Revolution-Real-Time-Strategic/dp/0940069547?tag=wondelai00-20) and Leslie Crutchfield's [*"Forces for Good"*](https://www.amazon.com/Forces-Good-Practices-High-Impact-Nonprofits/dp/0470561580?tag=wondelai00-20).
+
+**Use when you need to:**
+- Conduct a strategic assessment of a grassroots cancer support organization
+- Identify funding concentration risk and develop diversification strategy
+- Prepare for a board strategic planning retreat or annual planning session
+- Assess organizational readiness before a leadership transition
+- Build a 90-day action plan from a completed SWOT analysis
+- Design a SWOT facilitation process that includes patient and survivor voices
+- Evaluate threats from economic downturn, regulatory risk, or increased competition
+
+**Example prompts:**
+- *"Run a SWOT analysis for our grassroots cancer support nonprofit. We're a 5-year-old org with a $200K budget and one major donor who represents 55% of our revenue. Use swot-cancer-nonprofit skill."*
+- *"Help us facilitate a SWOT session with our board and two cancer survivors we serve. Use swot-cancer-nonprofit skill."*
+- *"Our founder is planning to retire in 18 months. What SWOT analysis should we do to prepare? Use swot-cancer-nonprofit skill."*
+- *"We just completed a SWOT. Help us convert the top strengths and opportunities into 90-day action priorities. Use swot-cancer-nonprofit skill."*
+- *"What threats should a grassroots cancer nonprofit be monitoring right now? Use swot-cancer-nonprofit skill."*
+
+---
+
 ## Learn More: The Skills Ecosystem
 
 Want to go deeper with skills — how they work, how to create your own, and what's available across the community?
@@ -1096,6 +1122,7 @@ The methodologies and frameworks referenced in these skills are the intellectual
 - **Clean Architecture**: Robert C. Martin
 - **Release It!**: Michael Nygard
 - **High Performance Browser Networking**: Ilya Grigorik
+- **SWOT Analysis / Nonprofit Strategy Revolution**: Albert Humphrey (SWOT framework); David La Piana; Leslie Crutchfield & Heather McLeod Grant; Jeanne Bell, Jan Masaoka & Steve Zimmerman
 
 These skills were created without directly copying or reproducing content from the original books or materials. They are based on:
 - Publicly available information about the methodologies
