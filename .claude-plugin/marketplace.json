@@ -130,7 +130,7 @@
     },
     {
       "name": "strategy-growth",
-      "description": "Business strategy and growth frameworks including Crossing the Chasm tech adoption, Blue Ocean Strategy value innovation, EOS business operating system, and Obviously Awesome positioning",
+      "description": "Business strategy and growth frameworks including Crossing the Chasm tech adoption, Blue Ocean Strategy value innovation, EOS business operating system, Obviously Awesome positioning, and SWOT analysis for grassroots cancer nonprofits",
       "version": "1.0.0",
       "author": {
         "name": "Wondel.ai",
@@ -140,14 +140,15 @@
       "repository": "https://github.com/wondelai/skills",
       "license": "MIT",
       "category": "productivity",
-      "keywords": ["strategy", "growth", "positioning", "blue-ocean", "eos", "go-to-market", "traction"],
+      "keywords": ["strategy", "growth", "positioning", "blue-ocean", "eos", "go-to-market", "traction", "nonprofit", "swot", "cancer-nonprofit"],
       "source": "./",
       "strict": false,
       "skills": [
         "./crossing-the-chasm",
         "./blue-ocean-strategy",
         "./traction-eos",
-        "./obviously-awesome"
+        "./obviously-awesome",
+        "./swot-cancer-nonprofit"
       ]
     },
     {
