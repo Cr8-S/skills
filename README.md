@@ -13,7 +13,7 @@ Agent skills for Claude Code and agentskills.io-compatible agents. Browse all sk
 # Install plugin collections
 /plugin install product-strategy@wondelai-skills      # Jobs to Be Done, Negotiation, Mom Test
 /plugin install ux-design@wondelai-skills             # Refactoring UI, iOS HIG, UX Heuristics, Hooked, Improve Retention, Web Typography, Top Design, Design of Everyday Things, Lean UX, Microinteractions
-/plugin install marketing-cro@wondelai-skills         # CRO Methodology, StoryBrand, Scorecard Marketing, Contagious, 1-Page Marketing
+/plugin install marketing-cro@wondelai-skills         # CRO Methodology, StoryBrand, Scorecard Marketing, Contagious, 1-Page Marketing, Affiliate Marketing
 /plugin install sales-influence@wondelai-skills       # Influence Psychology, Predictable Revenue, Made to Stick, $100M Offers
 /plugin install product-innovation@wondelai-skills    # Lean Startup, Design Sprint, Design of Everyday Things, Inspired, Continuous Discovery
 /plugin install strategy-growth@wondelai-skills       # Crossing the Chasm, Blue Ocean Strategy, Traction/EOS, Obviously Awesome
@@ -57,6 +57,7 @@ npx skills add wondelai/skills/hundred-million-offers
 npx skills add wondelai/skills/obviously-awesome
 npx skills add wondelai/skills/contagious
 npx skills add wondelai/skills/one-page-marketing
+npx skills add wondelai/skills/affiliate-marketing
 npx skills add wondelai/skills/mom-test
 npx skills add wondelai/skills/inspired-product
 npx skills add wondelai/skills/lean-ux
@@ -104,6 +105,7 @@ npx skills add wondelai/skills/high-perf-browser
 | [obviously-awesome](https://skills.wondel.ai/skills/obviously-awesome/) | Product positioning: competitive alternatives, unique value, target customers, market category | [April Dunford](https://x.com/aprildunford)'s [*"Obviously Awesome"*](https://www.amazon.com/Obviously-Awesome-Product-Positioning-Customers/dp/1999023005?tag=wondelai00-20) |
 | [contagious](https://skills.wondel.ai/skills/contagious/) | Word-of-mouth and virality using the STEPPS framework | [Jonah Berger](https://x.com/j1berger)'s [*"Contagious"*](https://www.amazon.com/Contagious-Things-Catch-Jonah-Berger/dp/1451686587?tag=wondelai00-20) |
 | [one-page-marketing](https://skills.wondel.ai/skills/one-page-marketing/) | End-to-end marketing plan: 9-square grid from prospect to raving fan | [Allan Dib](https://x.com/successwise)'s [*"The 1-Page Marketing Plan"*](https://www.amazon.com/1-Page-Marketing-Plan-Customers-Money/dp/1989025013?tag=wondelai00-20) |
+| [affiliate-marketing](https://skills.wondel.ai/skills/affiliate-marketing/) | Profitable affiliate campaigns: network selection, niche research, faceless social media across YouTube, TikTok, Instagram, Pinterest, Reddit | Industry best practices from ClickBank, ShareASale, Impact, and leading faceless content creators |
 | [mom-test](https://skills.wondel.ai/skills/mom-test/) | Customer interview framework: talk about their life, not your idea | [Rob Fitzpatrick](https://x.com/robfitz)'s [*"The Mom Test"*](https://www.amazon.com/Mom-Test-customers-business-everyone/dp/1492180742?tag=wondelai00-20) |
 | [inspired-product](https://skills.wondel.ai/skills/inspired-product/) | Empowered product teams with discovery and delivery dual-track | [Marty Cagan](https://x.com/caborez)'s [*"Inspired"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507?tag=wondelai00-20) |
 | [lean-ux](https://skills.wondel.ai/skills/lean-ux/) | Hypothesis-driven UX design with rapid experiments | [Jeff Gothelf](https://x.com/jboogie)'s [*"Lean UX"*](https://www.amazon.com/Lean-UX-Applying-Principles-Experience/dp/1098116305?tag=wondelai00-20) |
@@ -735,6 +737,30 @@ Complete end-to-end marketing plan on a single page using Allan Dib's 9-square g
 
 ---
 
+### [affiliate-marketing](https://skills.wondel.ai/skills/affiliate-marketing/)
+
+Profitable affiliate marketing framework for faceless social media campaigns. Covers network and program selection, high-converting niche research, per-platform strategy (YouTube, TikTok, Instagram, Pinterest, Reddit), script-first content production, funnel and conversion optimization, and KPI tracking for scaling — all without ever appearing on camera.
+
+**About the framework:** This skill synthesizes best practices from the leading affiliate marketing platforms (ClickBank, ShareASale, Impact) and faceless content creation strategies documented by top affiliate marketers. It draws on publicly available data from ClickBank's affiliate resource center, Shopify's affiliate marketing research, and conversion rate benchmarks from Partnero and Zealousweb. Commission rates and platform details reflect the 2025 affiliate landscape.
+
+**Use when you need to:**
+- Find the most profitable affiliate programs for your niche
+- Launch a faceless YouTube, TikTok, Instagram, Pinterest, or Reddit campaign
+- Select the right niche using market size and commission data
+- Write affiliate review scripts and content without appearing on camera
+- Build and optimize a post-click funnel that converts above 1%
+- Track EPC, conversion rate, and revenue across multiple programs
+- Scale affiliate income by diversifying traffic across platforms
+
+**Example prompts:**
+- *"Find the best affiliate programs for the AI tools niche with highest recurring commissions. Use affiliate-marketing skill."*
+- *"Write a YouTube review script for HubSpot CRM using the AIDA framework. Use affiliate-marketing skill."*
+- *"Design a 5-platform repurposing workflow for my affiliate content. Use affiliate-marketing skill."*
+- *"My affiliate conversion rate is 0.3% — diagnose the funnel and suggest improvements. Use affiliate-marketing skill."*
+- *"Which niche should I enter for faceless YouTube affiliate marketing in 2025? Use affiliate-marketing skill."*
+
+---
+
 ### [mom-test](https://skills.wondel.ai/skills/mom-test/)
 
 Customer interview framework that teaches you to talk about customers' lives instead of your idea. The three rules: talk about their life not your idea, ask about specifics in the past, and talk less.
@@ -1081,6 +1107,7 @@ The methodologies and frameworks referenced in these skills are the intellectual
 - **Obviously Awesome**: April Dunford
 - **Contagious**: Jonah Berger
 - **The 1-Page Marketing Plan**: Allan Dib
+- **Affiliate Marketing**: Industry best practices from ClickBank, ShareASale, Impact, and leading faceless content creators; framework synthesized from public platform guides and conversion research
 - **The Mom Test**: Rob Fitzpatrick
 - **Inspired**: Marty Cagan
 - **Lean UX**: Jeff Gothelf, Josh Seiden
