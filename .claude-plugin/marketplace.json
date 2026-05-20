@@ -62,8 +62,8 @@
     },
     {
       "name": "marketing-cro",
-      "description": "Marketing and conversion optimization skills including CRO methodology, StoryBrand messaging, Scorecard Marketing lead generation, viral marketing (Contagious), and 1-Page Marketing Plan",
-      "version": "1.0.0",
+      "description": "Marketing and conversion optimization skills including CRO methodology, StoryBrand messaging, Scorecard Marketing lead generation, viral marketing (Contagious), 1-Page Marketing Plan, and Affiliate Marketing for faceless social media campaigns",
+      "version": "1.1.0",
       "author": {
         "name": "Wondel.ai",
         "url": "https://wondel.ai"
@@ -72,7 +72,7 @@
       "repository": "https://github.com/wondelai/skills",
       "license": "MIT",
       "category": "productivity",
-      "keywords": ["marketing", "cro", "conversion", "storybrand", "copywriting", "lead-generation", "virality"],
+      "keywords": ["marketing", "cro", "conversion", "storybrand", "copywriting", "lead-generation", "virality", "affiliate-marketing", "faceless-campaigns", "passive-income", "social-media-monetization"],
       "source": "./",
       "strict": false,
       "skills": [
@@ -80,7 +80,8 @@
         "./storybrand-messaging",
         "./scorecard-marketing",
         "./contagious",
-        "./one-page-marketing"
+        "./one-page-marketing",
+        "./affiliate-marketing"
       ]
     },
     {
